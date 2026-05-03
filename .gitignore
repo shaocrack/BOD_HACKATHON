@@ -119,8 +119,35 @@ credentials.json
 *.tar.gz
 *.rar
 
-# Cleanup scripts (already executed)
+# Cleanup scripts
 cleanup_project.bat
 cleanup_project.sh
+
+# Unnecessary MD files (keep only professional English docs)
+ENHANCEMENT_PLAN.md
+IMPLEMENTATION_PLAN.md
+MAJOR_UPGRADE_ANALYSIS.md
+REACT_SETUP_GUIDE.md
+START_DEMO.md
+INICIAR_FRONTEND.md
+README_FINAL.md
+INNOVATIVE_FEATURES_STATUS.md
+bob_sessions/COMO_BOB_ME_AYUDO.md
+
+# Old HTML/CSS/JS files (pre-React version)
+index.html
+style.css
+app.js
+login.html
+dashboard.html
+
+# Hackathon PDF (already read)
+IBM-Bob-Dev-Day-hackathon-guide.pdf
+
+# Keep these important files:
+# - README.md (main project documentation)
+# - INNOVATIVE_FEATURES.md (innovative features)
+# - bob_sessions/HOW_BOB_HELPED.md (Bob collaboration)
+# - bob_sessions/ (all Bob documentation)
 
 # Made with Bob
